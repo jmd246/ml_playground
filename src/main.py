@@ -7,9 +7,7 @@ def main():
 
     # print the dsata set
     house_data = HouseData("resources/AmesHousing.xls").get_data()
-    # will take a while to load the large dataset
-    #  instead of loading the entire dataset at once, we can load it in chunks using the load_large_dataset method. This will help reduce memory usage and improve performance when working with large datasets.
-    # print(house_data.get_data().to_markdown())
+    
 
     # let look at the data
     print(house_data.shape)
