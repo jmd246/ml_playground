@@ -1,5 +1,3 @@
-from re import sub
-
 from data import HouseData
 
 
@@ -11,10 +9,9 @@ def main():
 
     # let look at the data
     print(house_data.shape)
-    print(house_data.info)
-    print(house_data.describe)
+    house_data.info()
+    house_data.describe()
     print(house_data.isnull().sum().sort_values(ascending=False))
-    X = ...
     y = house_data["SalePrice"]
     # remove PID SalePrice and Order
     X = house_data.drop(columns=["PID", "Order", "SalePrice"])
